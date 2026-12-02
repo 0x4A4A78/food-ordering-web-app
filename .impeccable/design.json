@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T12:16:20+00:00",
+  "title": "Design System: ครัวหน้าซอย",
+  "extensions": {
+    "colorMeta": {
+      "leaf": {
+        "role": "primary",
+        "displayName": "เขียวใบไม้",
+        "canonical": "#2f6b52",
+        "tonalRamp": [
+          "#1e2f28",
+          "#315647",
+          "#408166",
+          "#4dae86",
+          "#79bda0",
+          "#a4ccbb",
+          "#cbdfd7",
+          "#f0f5f3"
+        ]
+      },
+      "leaf-deep": {
+        "role": "primary",
+        "displayName": "เขียวใบไม้เข้ม",
+        "canonical": "#204b3a",
+        "tonalRamp": [
+          "#1d2f28",
+          "#305747",
+          "#3f8267",
+          "#4cb088",
+          "#78bea2",
+          "#a3cdbc",
+          "#cbdfd7",
+          "#f0f5f3"
+        ]
+      },
+      "coral": {
+        "role": "secondary",
+        "displayName": "ปะการัง",
+        "canonical": "#b9473e",
+        "tonalRamp": [
+          "#311d1b",
+          "#5b2f2b",
+          "#8a3d37",
+          "#bc4940",
+          "#c6766f",
+          "#d2a29e",
+          "#e2cac9",
+          "#f5f0ef"
+        ]
+      },
+      "coral-deep": {
+        "role": "secondary",
+        "displayName": "ปะการังเข้ม",
+        "canonical": "#96362f",
+        "tonalRamp": [
+          "#321c1b",
+          "#5d2e2a",
+          "#8c3b35",
+          "#bf453d",
+          "#c8736d",
+          "#d3a09d",
+          "#e2cac8",
+          "#f5f0ef"
+        ]
+      },
+      "rose": {
+        "role": "secondary",
+        "displayName": "ชมพูกุหลาบ",
+        "canonical": "#f9dedb",
+        "tonalRamp": [
+          "#361a16",
+          "#662821",
+          "#9b3126",
+          "#d73625",
+          "#d9695c",
+          "#dd9a93",
+          "#e7c7c3",
+          "#f6efee"
+        ]
+      },
+      "butter": {
+        "role": "tertiary",
+        "displayName": "เหลืองเนย",
+        "canonical": "#f6c95f",
+        "tonalRamp": [
+          "#3a2e12",
+          "#6f5518",
+          "#aa7e17",
+          "#edab0e",
+          "#e9ba4d",
+          "#e7cb89",
+          "#ebdebf",
+          "#f7f4ed"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "พื้นเขียวขาว",
+        "canonical": "#f8fbf6",
+        "tonalRamp": [
+          "#252f1e",
+          "#405631",
+          "#5a8041",
+          "#74ae4e",
+          "#94bc79",
+          "#b4cca4",
+          "#d3dfcb",
+          "#f2f5f0"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "ขาว",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#434343",
+          "#616161",
+          "#7e7e7e",
+          "#9b9b9b",
+          "#b8b8b8",
+          "#d5d5d5",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "หมึกเขียว",
+        "canonical": "#23352d",
+        "tonalRamp": [
+          "#222b27",
+          "#3a4d44",
+          "#507162",
+          "#649781",
+          "#89ad9d",
+          "#adc3b9",
+          "#d0dad6",
+          "#f1f3f2"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "เทาเขียว",
+        "canonical": "#5f6e67",
+        "tonalRamp": [
+          "#252826",
+          "#404744",
+          "#5b6761",
+          "#75877e",
+          "#94a19b",
+          "#b4bcb8",
+          "#d3d7d5",
+          "#f2f3f2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "เส้นมินต์",
+        "canonical": "#dbe6df",
+        "tonalRamp": [
+          "#222a25",
+          "#3b4c41",
+          "#526f5c",
+          "#679478",
+          "#8bab97",
+          "#afc1b5",
+          "#d1dad4",
+          "#f1f3f2"
+        ]
+      },
+      "mint": {
+        "role": "neutral",
+        "displayName": "มินต์",
+        "canonical": "#dcefe4",
+        "tonalRamp": [
+          "#1e2f25",
+          "#315541",
+          "#427f5c",
+          "#4fac76",
+          "#7abb96",
+          "#a5cbb5",
+          "#ccded4",
+          "#f0f4f2"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "พาดหัวหน้าแรก คิวของฉัน คิวในครัว"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "หัวข้อส่วนและชื่อเมนูในหน้าต่างตัวเลือก"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "ชื่ออาหาร ชื่อลูกค้า รายการในใบสั่ง"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "ข้อความทั่วไป"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "หมวดอาหาร ป้ายสถานะ ป้ายตัวเลือก"
+      },
+      "queue-number": {
+        "displayName": "Queue Number",
+        "purpose": "เลขคิวบนใบคิวและกระดานเรียกรับ"
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 18px 50px rgba(35, 53, 45, .14)",
+        "purpose": "ใบคิว side sheet และหน้าต่างตัวเลือก"
+      },
+      {
+        "name": "action-bar",
+        "value": "0 10px 28px rgba(99, 43, 38, .28)",
+        "purpose": "แถบดูตะกร้าบนมือถือ"
+      }
+    ],
+    "motion": [
+      {
+        "name": "sheet-slide",
+        "value": "220ms cubic-bezier(.2, .8, .2, 1)",
+        "purpose": "ตะกร้าเลื่อนเข้าจากขวา"
+      },
+      {
+        "name": "scrim-fade",
+        "value": "160ms ease-out",
+        "purpose": "พื้นมืดหลังตะกร้า"
+      },
+      {
+        "name": "ready-land",
+        "value": "600ms cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "เลขคิวพร้อมรับเข้ามาบนกระดานเรียกรับ"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "390px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "tablet",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "ปุ่มหลัก",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "การกระทำหลัก เช่น ตรวจคิว เริ่มทำ",
+      "html": "<button class=\"ds-btn-primary\">ตรวจคิว</button>",
+      "css": ".ds-btn-primary{min-height:46px;padding:0 20px;border:0;border-radius:10px;background:#2f6b52;color:#fff;font-weight:800;font-family:'Noto Sans Thai',sans-serif;cursor:pointer}.ds-btn-primary:hover{background:#204b3a}.ds-btn-primary:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    },
+    {
+      "name": "ปุ่มยืนยัน",
+      "kind": "button",
+      "refersTo": "button-checkout",
+      "description": "ยืนยันสั่งซื้อ ใส่ตะกร้า ส่งมอบแล้ว",
+      "html": "<button class=\"ds-btn-checkout\">ยืนยันและรับเลขคิว</button>",
+      "css": ".ds-btn-checkout{min-height:50px;padding:0 24px;border:0;border-radius:10px;background:#b9473e;color:#fff;font-weight:800;font-family:'Noto Sans Thai',sans-serif;cursor:pointer}.ds-btn-checkout:hover{background:#96362f}.ds-btn-checkout:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}.ds-btn-checkout:disabled{background:#d7ddd9;color:#66736c;cursor:not-allowed}"
+    },
+    {
+      "name": "ปุ่มเพิ่ม",
+      "kind": "button",
+      "refersTo": "button-add",
+      "description": "เพิ่มเมนูลงตะกร้าบนการ์ดอาหาร",
+      "html": "<button class=\"ds-btn-add\">เพิ่ม</button>",
+      "css": ".ds-btn-add{min-width:58px;min-height:44px;border:0;border-radius:10px;background:#f9dedb;color:#8f302a;font-weight:800;font-family:'Noto Sans Thai',sans-serif;cursor:pointer}.ds-btn-add:hover{background:#b9473e;color:#fff}.ds-btn-add:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    },
+    {
+      "name": "ปุ่มกรองหมวด",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "กรองหมวดอาหาร",
+      "html": "<div class=\"ds-filters\"><button class=\"ds-chip\" aria-pressed=\"true\">ทั้งหมด</button><button class=\"ds-chip\">ข้าว</button><button class=\"ds-chip\">เส้น</button></div>",
+      "css": ".ds-filters{display:flex;gap:8px}.ds-chip{min-height:44px;padding:0 17px;border:1px solid #dbe6df;border-radius:999px;background:#fff;color:#5f6e67;font-weight:700;font-family:'Noto Sans Thai',sans-serif;cursor:pointer}.ds-chip:hover,.ds-chip[aria-pressed=true]{border-color:#2f6b52;background:#2f6b52;color:#fff}.ds-chip:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    },
+    {
+      "name": "ป้ายตัวเลือกอาหาร",
+      "kind": "chip",
+      "refersTo": "chip-option",
+      "description": "ความเผ็ด ไข่ และหมายเหตุ",
+      "html": "<p class=\"ds-dish\">1× กะเพราหมูกรอบ <span class=\"ds-opt\">เผ็ดมาก</span><span class=\"ds-opt\">ไข่ดาว</span></p>",
+      "css": ".ds-dish{display:flex;gap:6px;align-items:baseline;font:700 17px 'Noto Sans Thai',sans-serif;color:#23352d}.ds-opt{padding:1px 10px;border-radius:999px;background:#dcefe4;color:#204b3a;font-size:13px;font-weight:700}"
+    },
+    {
+      "name": "ช่องกรอก",
+      "kind": "input",
+      "refersTo": "input-text",
+      "description": "ชื่อผู้สั่ง หมายเลขออเดอร์",
+      "html": "<input class=\"ds-input\" placeholder=\"เช่น เมย์…\">",
+      "css": ".ds-input{width:280px;min-height:48px;padding:0 14px;border:1px solid #c8d5cd;border-radius:10px;background:#fff;color:#23352d;font-family:'Noto Sans Thai',sans-serif;font-size:16px}.ds-input::placeholder{color:#7c8b84}.ds-input:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    },
+    {
+      "name": "แท็บนำทาง",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "เมนู / คิวของฉัน / หน้าร้าน",
+      "html": "<nav class=\"ds-nav\"><button aria-pressed=\"true\">เมนู</button><button>คิวของฉัน</button><button>หน้าร้าน</button></nav>",
+      "css": ".ds-nav{display:flex;gap:4px}.ds-nav button{min-height:46px;padding:0 16px;border:0;border-radius:10px;background:transparent;color:#5f6e67;font-weight:700;font-family:'Noto Sans Thai',sans-serif;cursor:pointer}.ds-nav button:hover,.ds-nav button[aria-pressed=true]{background:#dcefe4;color:#204b3a}.ds-nav button:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    },
+    {
+      "name": "ใบคิว",
+      "kind": "custom",
+      "refersTo": "queue-ticket",
+      "description": "หัวใบคิวสีเหลืองขอบฉีกในหน้าคิวของฉัน",
+      "html": "<div class=\"ds-ticket\"><span>หมายเลขคิว</span><strong>027-041</strong><small>สั่งเมื่อ 12:04 น.</small></div>",
+      "css": ".ds-ticket{position:relative;width:320px;padding:24px 28px;background:#f6c95f;color:#204b3a;font-family:'Noto Sans Thai',sans-serif;box-shadow:0 18px 50px rgba(35,53,45,.14)}.ds-ticket span{display:block;font-weight:800}.ds-ticket strong{display:block;font:500 56px/1.1 Mali,cursive;font-variant-numeric:tabular-nums}.ds-ticket:after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:16px;background:radial-gradient(circle at 8px 8px,transparent 7px,#fff 7.5px) 0 0/16px 16px repeat-x}"
+    },
+    {
+      "name": "เลขเรียกรับ",
+      "kind": "custom",
+      "refersTo": "ready-ticket",
+      "description": "แถวเลขคิวพร้อมรับบนกระดานเรียกรับในหน้าร้าน",
+      "html": "<div class=\"ds-board\"><div class=\"ds-ready\"><div><span class=\"ds-num\"><small>027-</small>045</span><span class=\"ds-name\">มาย</span></div><button>ส่งมอบแล้ว</button></div></div>",
+      "css": ".ds-board{padding:24px;background:#204b3a;font-family:'Noto Sans Thai',sans-serif}.ds-ready{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}.ds-num{display:block;color:#f6c95f;font:500 64px/1 Mali,cursive;font-variant-numeric:tabular-nums}.ds-num small{color:#cfe6d8;font:700 18px 'Noto Sans Thai',sans-serif}.ds-name{display:block;margin-top:6px;color:#fff;font-weight:700}.ds-ready button{min-height:50px;padding:0 16px;border:0;border-radius:12px;background:#b9473e;color:#fff;font-weight:800;cursor:pointer}.ds-ready button:hover{background:#96362f}.ds-ready button:focus-visible{outline:3px solid #f6c95f;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "ใบคิวที่เป็นมิตร (The Friendly Queue Slip)",
+    "overview": "**Creative North Star: \"ใบคิวที่เป็นมิตร\" (The Friendly Queue Slip)**\n\nทั้งระบบมีบุคลิกเหมือนใบคิวของร้านอาหารตามสั่งในซอย ไม่ใช่แอปเดลิเวอรีขนาดใหญ่ ลูกค้าต้องรู้ภายในไม่กี่วินาทีว่าต้องทำอะไรต่อ และอาหารอยู่ขั้นไหนแล้ว ส่วนคนในร้านต้องเห็นว่าต้องทำจานไหนก่อน ความน่ารักอยู่ในตัวอักษร Mali ที่เหมือนเขียนมือบนใบสั่ง กับใบคิวสีเหลืองขอบฉีก ส่วนที่เหลือเรียบ ชัด และกดง่าย\n\nความหนาแน่นแบ่งตามหน้า หน้าเมนูโปร่ง มีรูปอาหารนำ หน้าคิวของฉันใช้ใบคิวใบเดียวขนาดใหญ่ ส่วนหน้าร้านแบ่งจอเป็นสองโลก ซ้ายเป็นคิวในครัวที่อ่านรายละเอียดได้ ขวาเป็นกระดานเรียกลูกค้าสีเขียวเข้มที่อ่านได้จากระยะไกล",
+    "keyCharacteristics": [
+      "พื้นเขียวขาว (#f8fbf6) ไม่ใช่ครีม ทำให้ทั้งระบบสดและสะอาด",
+      "เขียวใบไม้เป็นแบรนด์และปุ่มหลัก ปะการังใช้กับตะกร้า เลขออเดอร์ และสิ่งที่ต้องตอบสนอง เหลืองเนยใช้กับเลขคิวเท่านั้น",
+      "Mali ใช้กับพาดหัวและตัวเลขคิว ข้อความใช้งานทั้งหมดใช้ Noto Sans Thai",
+      "ทุกจุดที่กดได้สูงอย่างน้อย 44px",
+      "สถานะบอกด้วยสีและคำเสมอ ไม่ใช้สีอย่างเดียว"
+    ],
+    "rules": [
+      {
+        "name": "The Butter Is for Numbers Rule",
+        "body": "เหลืองเนยใช้กับเลขคิวและสิ่งที่ลูกค้าต้องจำ ไม่ใช้เป็นพื้นตกแต่ง",
+        "section": "colors"
+      },
+      {
+        "name": "The Coral Means Act Rule",
+        "body": "ปะการังปรากฏตรงที่คนต้องลงมือ: ยืนยัน ส่งมอบ หรือดูเลขออเดอร์ ไม่ใช้เป็นสีหัวข้อทั่วไป",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Money Rule",
+        "body": "ราคา จำนวน เวลา และเลขคิวใช้ `font-variant-numeric: tabular-nums` เสมอ ตัวเลขจะไม่ขยับเวลาอัปเดต",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-at-Rest Rule",
+        "body": "การ์ดและใบสั่งในหน้าไม่มีเงา เงาใช้เฉพาะสิ่งที่ลอยทับเนื้อหา",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** ใช้เขียวใบไม้กับการกระทำหลัก และปะการังกับการยืนยัน ส่งมอบ และเลขออเดอร์",
+      "**Do** แสดงสถานะออเดอร์ด้วยชื่อขั้นภาษาไทยคู่กับสีเสมอ",
+      "**Do** ให้ทุกจุดที่กดได้สูงอย่างน้อย 44px และมีวงแหวนโฟกัสสีเหลืองเนย",
+      "**Do** แสดงตัวเลือกอาหาร (เผ็ด/ไข่/หมายเหตุ) เป็นป้ายมินต์ทุกที่ที่มีรายการอาหาร",
+      "**Do** ปิด animation และ transition เมื่อ `prefers-reduced-motion: reduce`"
+    ],
+    "donts": [
+      "**Don't** ใช้พื้นครีมแทนพื้นเขียวขาว (#f8fbf6)",
+      "**Don't** ใช้ Mali กับข้อความยาว ปุ่ม หรือช่องกรอก",
+      "**Don't** กลับไปใช้บอร์ด 4 คอลัมน์เท่ากันในหน้าร้าน",
+      "**Don't** ใช้แถบสีด้านเดียวของกล่องบอกสถานะ ให้ใช้พื้นอ่อนและขอบทั้งกรอบพร้อมป้ายคำ",
+      "**Don't** ใช้เหลืองเนยเป็นพื้นตกแต่งทั่วไป เพราะสีนี้สงวนไว้สำหรับเลขคิว"
+    ]
+  }
+}
